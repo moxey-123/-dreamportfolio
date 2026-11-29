@@ -1,0 +1,1910 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore projects designed and developed by ALII TECH, including web applications, business websites, WordPress solutions and data projects.">
+    <title>Projects | ALII TECH</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+>
+    <style>
+        :root {
+            --primary: #34d399;
+            --primary-dark: #059669;
+            --background: #061510;
+            --surface: #10251c;
+            --surface-light: #142d22;
+            --text: #d6e5df;
+            --muted: #9aafa6;
+            --border: rgba(167,243,208,.13);
+            --gradient: linear-gradient(135deg,#6ee7b7,#10b981);
+            --container: 1200px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button {
+            font: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .container {
+            width: min(90%, var(--container));
+            margin: auto;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        .section-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            color: var(--primary);
+            font-size: .78rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 17px;
+        }
+
+        .section-label::before {
+            content: "";
+            width: 25px;
+            height: 2px;
+            background: var(--primary);
+        }
+
+        .section-heading {
+            max-width: 720px;
+            margin-bottom: 45px;
+        }
+
+        .section-heading h2 {
+            font-size: clamp(2rem,4vw,3.1rem);
+            line-height: 1.2;
+            letter-spacing: -1.5px;
+            margin-bottom: 17px;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+            max-width: 620px;
+        }
+
+        .gradient-text {
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        /* NAVIGATION */
+
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(6,21,16,.92);
+            backdrop-filter: blur(18px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .navbar {
+            min-height: 82px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        .logo {
+            font-size: 1.55rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            color: #fff;
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 31px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--muted);
+            font-size: .91rem;
+            font-weight: 600;
+            transition: color .3s ease;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--primary);
+        }
+
+        .nav-button {
+            padding: 11px 21px;
+            border-radius: 7px;
+            background: var(--gradient);
+            color: #052016 !important;
+            font-weight: 800 !important;
+            transition: transform .3s, box-shadow .3s;
+        }
+
+        .nav-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(16,185,129,.2);
+        }
+
+        .menu-toggle {
+            display: none;
+            background: transparent;
+            color: var(--primary);
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            padding: 8px 12px;
+            font-size: 1.4rem;
+            cursor: pointer;
+        }
+
+        /* BUTTONS */
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            min-height: 52px;
+            padding: 14px 26px;
+            border: 1px solid transparent;
+            border-radius: 9px;
+            font-family: inherit;
+            font-size: .92rem;
+            font-weight: 800;
+            line-height: 1.2;
+            text-align: center;
+            text-decoration: none;
+            white-space: normal;
+            cursor: pointer;
+            transition: transform .25s ease, box-shadow .25s ease,
+                        background .25s ease, border-color .25s ease,
+                        color .25s ease;
+        }
+
+        .btn span {
+            display: inline-block;
+            font-size: 1.15rem;
+            line-height: 1;
+            transition: transform .25s ease;
+        }
+
+        .btn-primary {
+            color: #052016;
+            background: var(--gradient);
+            border-color: rgba(110,231,183,.45);
+            box-shadow: 0 8px 24px rgba(16,185,129,.14);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 13px 32px rgba(16,185,129,.28);
+        }
+
+        .btn-primary:hover span {
+            transform: translateX(4px);
+        }
+
+        .btn-outline {
+            color: var(--text);
+            border-color: rgba(167,243,208,.24);
+            background: rgba(16,37,28,.45);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--primary);
+            color: #a7f3d0;
+            background: rgba(16,185,129,.08);
+            transform: translateY(-3px);
+        }
+
+        .btn:focus-visible,
+        .filter-btn:focus-visible,
+        .menu-toggle:focus-visible {
+            outline: 3px solid rgba(110,231,183,.75);
+            outline-offset: 4px;
+        }
+
+        .btn:active {
+            transform: translateY(-1px);
+        }
+
+        .btn:disabled {
+            opacity: .65;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+
+        /* HERO */
+
+        .projects-hero {
+            min-height: 570px;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding: 105px 0 95px;
+            background:
+                radial-gradient(ellipse at 80% 35%,rgba(16,185,129,.13),transparent 40%),
+                linear-gradient(145deg,#061510,#091d14 65%,#061510);
+        }
+
+        .hero-glow {
+            position: absolute;
+            width: 390px;
+            height: 390px;
+            border-radius: 50%;
+            right: -100px;
+            top: 50px;
+            background: rgba(16,185,129,.08);
+            filter: blur(90px);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 820px;
+            animation: riseIn .9s ease both;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(2.8rem,6vw,5rem);
+            line-height: 1.08;
+            letter-spacing: -3px;
+            margin-bottom: 25px;
+        }
+
+        .hero-content > p {
+            color: var(--muted);
+            max-width: 650px;
+            font-size: 1.08rem;
+            margin-bottom: 32px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        .hero-note {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 48px;
+            color: var(--muted);
+            font-size: .86rem;
+        }
+
+        .hero-note span {
+            color: var(--primary);
+            font-size: 1.2rem;
+        }
+
+        /* PROJECT STATISTICS */
+
+        .stats-strip {
+            background: #091b13;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+        }
+
+        .stat-item {
+            padding: 30px 20px;
+            text-align: center;
+            border-right: 1px solid var(--border);
+        }
+
+        .stat-item:last-child {
+            border-right: 0;
+        }
+
+        .stat-item strong {
+            display: block;
+            color: var(--primary);
+            font-size: 2rem;
+            line-height: 1.2;
+            margin-bottom: 5px;
+        }
+
+        .stat-item span {
+            color: var(--muted);
+            font-size: .88rem;
+        }
+
+        /* PROJECTS */
+
+        .portfolio-section {
+            background: var(--background);
+        }
+
+        .portfolio-top {
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            gap: 25px;
+            margin-bottom: 35px;
+        }
+
+        .portfolio-top .section-heading {
+            margin-bottom: 0;
+        }
+
+        .project-count {
+            color: var(--muted);
+            font-size: .9rem;
+            white-space: nowrap;
+            padding-bottom: 8px;
+        }
+
+        .filter-area {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 35px;
+        }
+
+        .filter-btn {
+            padding: 9px 17px;
+            border-radius: 30px;
+            border: 1px solid var(--border);
+            background: var(--surface);
+            color: var(--muted);
+            font-size: .84rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: rgba(52,211,153,.12);
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2,minmax(0,1fr));
+            gap: 28px;
+        }
+
+        .project-card {
+            min-width: 0;
+            overflow: hidden;
+            background: linear-gradient(145deg,#10251c,#0b1d15);
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            transition: transform .4s ease,border-color .4s ease,box-shadow .4s ease;
+            animation: riseIn .65s ease both;
+        }
+
+        .project-card:hover {
+            transform: translateY(-9px);
+            border-color: rgba(52,211,153,.5);
+            box-shadow: 0 22px 55px rgba(0,0,0,.22);
+        }
+
+        .project-image {
+            position: relative;
+            height: 290px;
+            overflow: hidden;
+            background: linear-gradient(135deg,#17432f,#0a1b13);
+        }
+
+        .project-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .7s ease;
+        }
+
+        .project-card:hover .project-image img {
+            transform: scale(1.06);
+        }
+
+        .image-placeholder {
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(110,231,183,.7);
+            font-size: 3rem;
+            font-weight: 800;
+            letter-spacing: 5px;
+        }
+
+        .project-number {
+            position: absolute;
+            top: 17px;
+            left: 17px;
+            padding: 6px 12px;
+            border-radius: 5px;
+            background: rgba(6,21,16,.88);
+            border: 1px solid var(--border);
+            color: var(--primary);
+            font-size: .75rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .project-content {
+            padding: 27px;
+        }
+
+        .project-content h3 {
+            font-size: 1.45rem;
+            line-height: 1.3;
+            margin-bottom: 12px;
+        }
+
+        .project-description {
+            color: var(--muted);
+            font-size: .92rem;
+            line-height: 1.8;
+            margin-bottom: 22px;
+        }
+
+        .tech-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 25px;
+        }
+
+        .tech-tag {
+            display: inline-flex;
+            padding: 6px 11px;
+            background: rgba(52,211,153,.08);
+            border: 1px solid rgba(52,211,153,.13);
+            border-radius: 5px;
+            color: #a7f3d0;
+            font-size: .75rem;
+            font-weight: 700;
+        }
+
+        .project-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding-top: 19px;
+            border-top: 1px solid var(--border);
+        }
+
+        .project-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            color: var(--primary);
+            font-size: .85rem;
+            font-weight: 800;
+            transition: color .3s;
+        }
+
+        .project-link:hover {
+            color: #a7f3d0;
+        }
+
+        .project-link.secondary {
+            color: var(--muted);
+        }
+
+        .project-link.secondary:hover {
+            color: var(--primary);
+        }
+
+        .loading-state,
+        .empty-state,
+        .error-state {
+            grid-column: 1/-1;
+            text-align: center;
+            padding: 65px 25px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+        }
+
+        .state-icon {
+            display: block;
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .loading-state p,
+        .empty-state p,
+        .error-state p {
+            color: var(--muted);
+            margin: 8px auto 20px;
+            max-width: 480px;
+        }
+
+        .loading-spinner {
+            width: 35px;
+            height: 35px;
+            border: 3px solid var(--border);
+            border-top-color: var(--primary);
+            border-radius: 50%;
+            margin: 0 auto 18px;
+            animation: spin 1s linear infinite;
+        }
+
+        .no-filter-results {
+            grid-column: 1/-1;
+            padding: 35px;
+            text-align: center;
+            color: var(--muted);
+            border: 1px dashed var(--border);
+            border-radius: 12px;
+        }
+
+        /* APPROACH */
+
+        .approach-section {
+            background: #091b13;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .approach-grid {
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap: 20px;
+        }
+
+        .approach-card {
+            padding: 27px 22px;
+            border-radius: 12px;
+            background: linear-gradient(145deg,#10251c,#0c1e16);
+            border: 1px solid var(--border);
+            transition: .35s;
+        }
+
+        .approach-card:hover {
+            transform: translateY(-7px);
+            border-color: var(--primary);
+        }
+
+        .approach-icon {
+            width: 48px;
+            height: 48px;
+            display: grid;
+            place-items: center;
+            border-radius: 10px;
+            background: rgba(52,211,153,.1);
+            color: var(--primary);
+            font-size: 1.4rem;
+            margin-bottom: 20px;
+        }
+
+        .approach-card h3 {
+            font-size: 1.05rem;
+            margin-bottom: 10px;
+        }
+
+        .approach-card p {
+            color: var(--muted);
+            font-size: .87rem;
+        }
+
+        /* CAPABILITIES */
+
+        .capabilities-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 65px;
+            align-items: center;
+        }
+
+        .capabilities-copy h2 {
+            font-size: clamp(2rem,4vw,3rem);
+            line-height: 1.2;
+            letter-spacing: -1px;
+            margin-bottom: 20px;
+        }
+
+        .capabilities-copy p {
+            color: var(--muted);
+            margin-bottom: 25px;
+        }
+
+        .capability-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .capability-item {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            padding: 15px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-size: .9rem;
+            font-weight: 600;
+        }
+
+        .capability-item span {
+            color: var(--primary);
+        }
+
+        .capabilities-visual {
+            min-height: 390px;
+            position: relative;
+            display: grid;
+            place-items: center;
+            border-radius: 18px;
+            overflow: hidden;
+            background:
+                radial-gradient(circle at center,rgba(52,211,153,.17),transparent 55%),
+                linear-gradient(145deg,#102d20,#07150f);
+            border: 1px solid var(--border);
+        }
+
+        .visual-circle {
+            width: 230px;
+            height: 230px;
+            display: grid;
+            place-items: center;
+            border: 1px solid rgba(52,211,153,.35);
+            border-radius: 50%;
+            box-shadow: 0 0 80px rgba(16,185,129,.12),inset 0 0 55px rgba(16,185,129,.08);
+            animation: breathe 4s ease-in-out infinite;
+        }
+
+        .visual-circle span {
+            font-size: 3rem;
+            font-weight: 800;
+            letter-spacing: -3px;
+            color: var(--primary);
+        }
+
+        .floating-label {
+            position: absolute;
+            padding: 10px 15px;
+            background: rgba(16,37,28,.95);
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            color: #a7f3d0;
+            font-size: .8rem;
+            font-weight: 700;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .floating-label.one {
+            top: 17%;
+            left: 8%;
+        }
+
+        .floating-label.two {
+            right: 7%;
+            top: 35%;
+            animation-delay: 1s;
+        }
+
+        .floating-label.three {
+            bottom: 16%;
+            left: 18%;
+            animation-delay: 2s;
+        }
+
+        /* CTA */
+
+        .cta-section {
+            padding: 95px 0;
+            background:
+                radial-gradient(ellipse at 50% 100%,rgba(16,185,129,.15),transparent 65%),
+                #061510;
+        }
+
+        .cta-box {
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+            padding: 75px 30px;
+            border: 1px solid rgba(52,211,153,.25);
+            border-radius: 18px;
+            background: linear-gradient(135deg,#102b1e,#0b1c14);
+        }
+
+        .cta-box h2 {
+            font-size: clamp(2rem,4vw,3.2rem);
+            line-height: 1.2;
+            margin-bottom: 18px;
+        }
+
+        .cta-box p {
+            max-width: 620px;
+            margin: 0 auto 28px;
+            color: var(--muted);
+        }
+
+
+
+
+
+        
+        /* FOOTER */
+
+        .site-footer {
+            position: relative;
+            background: #071a12;
+            color: #d1ddd6;
+            padding: 80px 7% 25px;
+            overflow: hidden;
+            border-top: 1px solid rgba(16,185,129,.15);
+        }
+
+        .site-footer::before {
+            content: "";
+            position: absolute;
+            top: -180px;
+            left: 15%;
+            width: 350px;
+            height: 350px;
+            background: rgba(16,185,129,.07);
+            border-radius: 50%;
+            filter: blur(90px);
+            pointer-events: none;
+        }
+
+        .footer-container {
+            max-width: 1250px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-top {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1.2fr 1.3fr;
+            gap: 45px;
+            padding-bottom: 55px;
+        }
+
+        .footer-logo {
+            display: inline-block;
+            font-size: 28px;
+            font-weight: 800;
+            letter-spacing: -1px;
+            color: #fff;
+            margin-bottom: 20px;
+        }
+
+        .footer-logo span {
+            color: #10b981;
+        }
+
+        .footer-description {
+            max-width: 320px;
+            color: #91a69a;
+            font-size: 14px;
+            line-height: 1.9;
+            margin-bottom: 25px;
+        }
+
+        .footer-socials {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .footer-socials a {
+            width: 42px;
+            height: 42px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #b9c9bf;
+            background: rgba(255,255,255,.04);
+            border: 1px solid rgba(255,255,255,.08);
+            border-radius: 12px;
+            font-size: 16px;
+            transition: all .3s ease;
+        }
+
+        .footer-socials a:hover {
+            color: #fff;
+            background: #10b981;
+            border-color: #10b981;
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(16,185,129,.2);
+        }
+
+        .footer-column h3 {
+            color: #fff;
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 25px;
+        }
+
+        .footer-column h3::after {
+            content: "";
+            display: block;
+            width: 28px;
+            height: 2px;
+            background: #10b981;
+            margin-top: 12px;
+            border-radius: 5px;
+        }
+
+        .footer-column ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 14px;
+        }
+
+        .footer-column ul li a {
+            color: #91a69a;
+            font-size: 14px;
+            transition: color .3s ease, padding-left .3s ease;
+        }
+
+        .footer-column ul li a:hover {
+            color: #10b981;
+            padding-left: 5px;
+        }
+
+        .footer-contact p {
+            color: #91a69a;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 22px;
+        }
+
+        .footer-contact-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: #10b981;
+            font-size: 14px;
+            font-weight: 700;
+            transition: gap .3s ease;
+        }
+
+        .footer-contact-link:hover {
+            gap: 16px;
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            padding-top: 25px;
+            border-top: 1px solid rgba(255,255,255,.08);
+        }
+
+        .footer-bottom p {
+            color: #71877a;
+            font-size: 13px;
+            margin: 0;
+            line-height: 1.7;
+        }
+
+        .footer-bottom-tagline {
+            text-align: right;
+        }
+
+        /* SCROLL REVEAL */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity .7s ease, transform .7s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ANIMATIONS */
+
+        @keyframes riseIn {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes breathe {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.06);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+
+
+
+
+
+        /* RESPONSIVE */
+
+        @media (max-width: 1000px) {
+            .footer-top {
+                grid-template-columns: 1.5fr 1fr;
+                gap: 40px;
+            }
+        }
+
+        @media (max-width: 950px) {
+            .nav-links {
+                gap: 17px;
+            }
+
+            .nav-links a {
+                font-size: .84rem;
+            }
+
+            .approach-grid {
+                grid-template-columns: repeat(2,1fr);
+            }
+
+            .capabilities-grid {
+                gap: 35px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                min-height: 72px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-button {
+                display: none;
+            }
+
+            .nav-links {
+                position: absolute;
+                top: 72px;
+                left: 0;
+                right: 0;
+                display: none;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0;
+                padding: 15px 5% 22px;
+                background: #081a12;
+                border-bottom: 1px solid var(--border);
+            }
+
+            .nav-links.show {
+                display: flex;
+            }
+
+            .nav-links li a {
+                display: block;
+                padding: 12px 0;
+                font-size: .95rem;
+            }
+
+            .projects-hero {
+                min-height: auto;
+                padding: 85px 0;
+            }
+
+            .hero-content h1 {
+                letter-spacing: -2px;
+            }
+
+            .section-padding {
+                padding: 75px 0;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .project-image {
+                height: 260px;
+            }
+
+            .portfolio-top {
+                display: block;
+            }
+
+            .project-count {
+                margin-top: 20px;
+            }
+
+            .capabilities-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .capabilities-visual {
+                min-height: 330px;
+            }
+
+            .footer-top {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .site-footer {
+                padding: 60px 6% 22px;
+            }
+
+            .footer-top {
+                grid-template-columns: 1fr;
+                gap: 35px;
+                padding-bottom: 40px;
+            }
+
+            .footer-description {
+                max-width: 100%;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 10px;
+            }
+
+            .footer-bottom-tagline {
+                text-align: left;
+            }
+        }
+
+        @media (max-width: 520px) {
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stat-item {
+                border-right: 0;
+                border-bottom: 1px solid var(--border);
+            }
+
+            .stat-item:last-child {
+                border-bottom: 0;
+            }
+
+            .approach-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .capability-list {
+                grid-template-columns: 1fr;
+            }
+
+            .project-content {
+                padding: 22px;
+            }
+
+            .project-image {
+                height: 220px;
+            }
+
+            .hero-actions {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .hero-actions .btn {
+                width: 100%;
+                min-height: 54px;
+            }
+
+            .cta-box {
+                padding: 55px 22px;
+            }
+
+            .floating-label {
+                font-size: .68rem;
+                padding: 8px 10px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="index.html" class="logo">
+                ALII<span>TECH</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <a href="contact.html" class="nav-button">Let's Talk</a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="navLinks"
+            >
+                ☰
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="projects-hero">
+            <div class="hero-glow"></div>
+
+            <div class="container">
+                <div class="hero-content">
+                    <span class="section-label">MY PORTFOLIO</span>
+
+                    <h1>
+                        Ideas transformed into
+                        <span class="gradient-text">digital experiences.</span>
+                    </h1>
+
+                    <p>
+                        Explore a collection of projects built with creativity,
+                        technology and a focus on solving real-world problems.
+                        From modern websites to intelligent digital solutions,
+                        every project represents a commitment to quality.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#portfolio" class="btn btn-primary">
+                            Explore My Work <span>↘</span>
+                        </a>
+
+                        <a href="contact.html" class="btn btn-outline">
+                            Start a Project
+                        </a>
+                    </div>
+
+                    <div class="hero-note">
+                        <span>✦</span>
+                        <p>Designing. Developing. Solving real problems.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECT STATISTICS -->
+        <section class="stats-strip">
+            <div class="container stats-grid">
+                <div class="stat-item">
+                    <strong id="projectTotal">—</strong>
+                    <span>Projects in Portfolio</span>
+                </div>
+
+                <div class="stat-item">
+                    <strong id="technologyTotal">—</strong>
+                    <span>Technologies Used</span>
+                </div>
+
+                <div class="stat-item">
+                    <strong>100%</strong>
+                    <span>Commitment to Quality</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECT PORTFOLIO -->
+        <section class="portfolio-section section-padding" id="portfolio">
+            <div class="container">
+                <div class="portfolio-top reveal">
+                    <div class="section-heading">
+                        <span class="section-label">SELECTED WORK</span>
+                        <h2>Projects that bring <span class="gradient-text">ideas to life.</span></h2>
+                        <p>
+                            Take a closer look at my work, the technologies
+                            behind it and the solutions each project delivers.
+                        </p>
+                    </div>
+
+                    <div class="project-count" id="projectCount">
+                        Loading projects...
+                    </div>
+                </div>
+
+                <div class="filter-area reveal" id="filterArea">
+                    <button class="filter-btn active" data-filter="all">
+                        All Projects
+                    </button>
+                </div>
+
+                <div class="projects-grid" id="projectsGrid">
+                    <div class="loading-state">
+                        <div class="loading-spinner"></div>
+                        <h3>Loading my projects</h3>
+                        <p>Connecting to the ALII TECH portfolio...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECT APPROACH -->
+        <section class="approach-section section-padding">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label">HOW I WORK</span>
+                    <h2>A thoughtful process. <span class="gradient-text">Better results.</span></h2>
+                    <p>
+                        Every successful digital product starts with a clear
+                        understanding of the problem and a structured approach
+                        to building the right solution.
+                    </p>
+                </div>
+
+                <div class="approach-grid">
+                    <article class="approach-card reveal">
+                        <div class="approach-icon">⌕</div>
+                        <h3>01. Discover</h3>
+                        <p>Understand the goals, challenges and requirements behind every project.</p>
+                    </article>
+
+                    <article class="approach-card reveal">
+                        <div class="approach-icon">✧</div>
+                        <h3>02. Design</h3>
+                        <p>Plan intuitive experiences with clean layouts and thoughtful visual direction.</p>
+                    </article>
+
+                    <article class="approach-card reveal">
+                        <div class="approach-icon">⌘</div>
+                        <h3>03. Develop</h3>
+                        <p>Build reliable, responsive and functional solutions using modern technologies.</p>
+                    </article>
+
+                    <article class="approach-card reveal">
+                        <div class="approach-icon">↗</div>
+                        <h3>04. Improve</h3>
+                        <p>Test, refine and improve the final product for a better user experience.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- TECHNOLOGY CAPABILITIES -->
+        <section class="section-padding">
+            <div class="container capabilities-grid">
+                <div class="capabilities-copy reveal">
+                    <span class="section-label">MY TOOLKIT</span>
+
+                    <h2>
+                        Technology chosen for
+                        <span class="gradient-text">the right solution.</span>
+                    </h2>
+
+                    <p>
+                        I work across different areas of technology, combining
+                        development, design and analytical thinking to create
+                        practical digital solutions.
+                    </p>
+
+                    <div class="capability-list">
+                        <div class="capability-item"><span>✦</span> HTML & CSS</div>
+                        <div class="capability-item"><span>✦</span> JavaScript</div>
+                        <div class="capability-item"><span>✦</span> React</div>
+                        <div class="capability-item"><span>✦</span> Node.js</div>
+                        <div class="capability-item"><span>✦</span> Express.js</div>
+                        <div class="capability-item"><span>✦</span> MongoDB</div>
+                        <div class="capability-item"><span>✦</span> Python</div>
+                        <div class="capability-item"><span>✦</span> MySQL</div>
+                        <div class="capability-item"><span>✦</span> WordPress</div>
+                        <div class="capability-item"><span>✦</span> Data Analysis</div>
+                    </div>
+                </div>
+
+                <div class="capabilities-visual reveal">
+                    <div class="visual-circle">
+                        <span>AT.</span>
+                    </div>
+
+                    <div class="floating-label one">Full Stack Development</div>
+                    <div class="floating-label two">Data & Insights</div>
+                    <div class="floating-label three">Creative Solutions</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-box reveal">
+                    <span class="section-label">HAVE AN IDEA?</span>
+
+                    <h2>
+                        Let's build something
+                        <span class="gradient-text">meaningful.</span>
+                    </h2>
+
+                    <p>
+                        Have a website, application or digital project in mind?
+                        Let's discuss your goals and turn your idea into a
+                        practical solution.
+                    </p>
+
+                    <a href="contact.html" class="btn btn-primary">
+                        Discuss Your Project <span>→</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+
+
+
+
+
+
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-container">
+
+            <div class="footer-top">
+
+                <!-- BRAND -->
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        ALII<span>TECH</span>
+                    </a>
+
+                    <p class="footer-description">
+                        Building elegant digital experiences, modern websites
+                        and smart technology solutions that help businesses grow.
+                    </p>
+
+                    <div class="footer-socials">
+                        <a href="https://github.com/moxey-123"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+
+                        <a href="https://www.linkedin.com/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="https://www.facebook.com/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- QUICK LINKS -->
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- SERVICES -->
+                <div class="footer-column">
+                    <h3>What I Do</h3>
+
+                    <ul>
+                        <li><a href="services.html">Web Development</a></li>
+                        <li><a href="services.html">WordPress Development</a></li>
+                        <li><a href="services.html">Data Analytics</a></li>
+                        <li><a href="services.html">IT Support</a></li>
+                        <li><a href="services.html">Software Solutions</a></li>
+                    </ul>
+                </div>
+
+                <!-- CONTACT -->
+                <div class="footer-column footer-contact">
+                    <h3>Let's Connect</h3>
+
+                    <p>
+                        Have a project or an idea?
+                        Let's create something meaningful together.
+                    </p>
+
+                    <a href="contact.html" class="footer-contact-link">
+                        Get In Touch
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- FOOTER BOTTOM -->
+            <div class="footer-bottom">
+                <p>
+                    &copy; <span id="currentYear"></span> ALII TECH.
+                    All rights reserved.
+                </p>
+
+                <p class="footer-bottom-tagline">
+                    Designed with care. Built with purpose.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+    <script>
+        const API_BASE_URL = 'http://localhost:5000/api';
+
+        const projectsGrid = document.getElementById('projectsGrid');
+        const filterArea = document.getElementById('filterArea');
+
+        let allProjects = [];
+        let activeFilter = 'all';
+
+        // NAVIGATION
+        function setupNavigation() {
+            const menuToggle = document.getElementById('menuToggle');
+            const navLinks = document.getElementById('navLinks');
+
+            menuToggle.addEventListener('click', () => {
+                const isOpen = navLinks.classList.toggle('show');
+
+                menuToggle.setAttribute('aria-expanded', String(isOpen));
+                menuToggle.innerHTML = isOpen ? '&times;' : '☰';
+            });
+
+            navLinks.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('show');
+                    menuToggle.setAttribute('aria-expanded', 'false');
+                    menuToggle.innerHTML = '☰';
+                });
+            });
+
+            document.addEventListener('click', event => {
+                if (
+                    !navLinks.contains(event.target) &&
+                    !menuToggle.contains(event.target)
+                ) {
+                    navLinks.classList.remove('show');
+                    menuToggle.setAttribute('aria-expanded', 'false');
+                    menuToggle.innerHTML = '☰';
+                }
+            });
+        }
+
+        // UPDATE FOOTER YEAR
+        function updateFooterYear() {
+            const yearElement = document.getElementById('currentYear');
+
+            if (yearElement) {
+                yearElement.textContent = new Date().getFullYear();
+            }
+        }
+
+        // SAFELY ESCAPE PROJECT TEXT
+        function escapeHTML(value) {
+            return String(value ?? '').replace(/[&<>"']/g, character => ({
+                '&': '&amp;',
+                '<': '&lt;',
+                '>': '&gt;',
+                '"': '&quot;',
+                "'": '&#039;'
+            })[character]);
+        }
+
+        // ACCEPT ONLY SAFE EXTERNAL LINKS
+        function safeExternalUrl(value) {
+            if (!value) return '';
+
+            try {
+                const url = new URL(value, window.location.href);
+
+                if (url.protocol !== 'http:' && url.protocol !== 'https:') {
+                    return '';
+                }
+
+                return url.href;
+            } catch {
+                return '';
+            }
+        }
+
+        // FETCH PROJECTS FROM BACKEND
+        async function loadProjects() {
+            projectsGrid.innerHTML = `
+                <div class="loading-state">
+                    <div class="loading-spinner"></div>
+                    <h3>Loading my projects</h3>
+                    <p>Please wait while the portfolio is loading.</p>
+                </div>
+            `;
+
+            try {
+                const response = await fetch(`${API_BASE_URL}/projects`);
+
+                if (!response.ok) {
+                    throw new Error(`Server returned ${response.status}`);
+                }
+
+                const result = await response.json();
+
+                if (!result.success) {
+                    throw new Error(result.message || 'Unable to load projects.');
+                }
+
+                allProjects = Array.isArray(result.projects)
+                    ? result.projects
+                    : [];
+
+                updateStatistics();
+                createFilters();
+                renderProjects();
+
+            } catch (error) {
+                console.error('Projects loading error:', error);
+
+                projectsGrid.innerHTML = `
+                    <div class="error-state">
+                        <span class="state-icon">!</span>
+                        <h3>Unable to load projects</h3>
+                        <p>
+                            The portfolio could not connect to the backend.
+                            Please make sure your ALII TECH server is running.
+                        </p>
+                        <button class="btn btn-primary" onclick="loadProjects()">
+                            Try Again
+                        </button>
+                    </div>
+                `;
+
+                document.getElementById('projectCount').textContent =
+                    'Projects temporarily unavailable';
+
+                document.getElementById('projectTotal').textContent = '—';
+                document.getElementById('technologyTotal').textContent = '—';
+            }
+        }
+
+        // UPDATE PROJECT STATISTICS
+        function updateStatistics() {
+            const technologies = new Set();
+
+            allProjects.forEach(project => {
+                if (Array.isArray(project.technologies)) {
+                    project.technologies.forEach(technology => {
+                        if (technology) {
+                            technologies.add(String(technology).trim());
+                        }
+                    });
+                }
+            });
+
+            document.getElementById('projectTotal').textContent =
+                allProjects.length;
+
+            document.getElementById('technologyTotal').textContent =
+                technologies.size;
+
+            document.getElementById('projectCount').textContent =
+                `${allProjects.length} ${allProjects.length === 1 ? 'project' : 'projects'} available`;
+        }
+
+        // CREATE TECHNOLOGY FILTER BUTTONS
+        function createFilters() {
+            const technologies = new Set();
+
+            allProjects.forEach(project => {
+                if (Array.isArray(project.technologies)) {
+                    project.technologies.forEach(technology => {
+                        const value = String(technology || '').trim();
+
+                        if (value) {
+                            technologies.add(value);
+                        }
+                    });
+                }
+            });
+
+            filterArea.innerHTML = `
+                <button class="filter-btn active" data-filter="all">
+                    All Projects
+                </button>
+            `;
+
+            [...technologies].sort().forEach(technology => {
+                const button = document.createElement('button');
+
+                button.className = 'filter-btn';
+                button.dataset.filter = technology;
+                button.textContent = technology;
+
+                filterArea.appendChild(button);
+            });
+
+            filterArea.querySelectorAll('.filter-btn').forEach(button => {
+                button.addEventListener('click', () => {
+                    activeFilter = button.dataset.filter;
+
+                    filterArea.querySelectorAll('.filter-btn').forEach(item => {
+                        item.classList.toggle('active', item === button);
+                    });
+
+                    renderProjects();
+                });
+            });
+        }
+
+        // RENDER PROJECT CARDS
+        function renderProjects() {
+            const filteredProjects = activeFilter === 'all'
+                ? allProjects
+                : allProjects.filter(project =>
+                    Array.isArray(project.technologies) &&
+                    project.technologies.some(technology =>
+                        String(technology).toLowerCase() === activeFilter.toLowerCase()
+                    )
+                );
+
+            if (allProjects.length === 0) {
+                projectsGrid.innerHTML = `
+                    <div class="empty-state">
+                        <span class="state-icon">✦</span>
+                        <h3>Projects are coming soon</h3>
+                        <p>
+                            New projects will appear here as they are added
+                            to the ALII TECH portfolio.
+                        </p>
+                        <a href="contact.html" class="btn btn-primary">
+                            Contact Me
+                        </a>
+                    </div>
+                `;
+                return;
+            }
+
+            if (filteredProjects.length === 0) {
+                projectsGrid.innerHTML = `
+                    <div class="no-filter-results">
+                        No projects currently use this technology.
+                    </div>
+                `;
+                return;
+            }
+
+            projectsGrid.innerHTML = filteredProjects.map((project, index) => {
+                const title = escapeHTML(project.title || 'Untitled Project');
+                const description = escapeHTML(
+                    project.description || 'Project details will be available soon.'
+                );
+
+                const technologies = Array.isArray(project.technologies)
+                    ? project.technologies
+                    : [];
+
+                const technologyTags = technologies.map(technology => `
+                    <span class="tech-tag">${escapeHTML(technology)}</span>
+                `).join('');
+
+                const imageUrl = safeExternalUrl(project.image);
+                const githubLink = safeExternalUrl(project.githubLink);
+                const liveLink = safeExternalUrl(project.liveLink);
+
+                const imageMarkup = imageUrl
+                    ? `
+                        <img
+                            src="${escapeHTML(imageUrl)}"
+                            alt="${title} project preview"
+                            loading="lazy"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                        >
+                        <div class="image-placeholder" style="display:none;">AT.</div>
+                    `
+                    : `<div class="image-placeholder">AT.</div>`;
+
+                const links = `
+                    ${liveLink ? `
+                        <a class="project-link" href="${escapeHTML(liveLink)}"
+                           target="_blank" rel="noopener noreferrer">
+                            View Live Project ↗
+                        </a>
+                    ` : ''}
+
+                    ${githubLink ? `
+                        <a class="project-link secondary" href="${escapeHTML(githubLink)}"
+                           target="_blank" rel="noopener noreferrer">
+                            GitHub Repository ↗
+                        </a>
+                    ` : ''}
+                `;
+
+                return `
+                    <article class="project-card" style="animation-delay:${index * 100}ms">
+                        <div class="project-image">
+                            ${imageMarkup}
+                            <span class="project-number">
+                                PROJECT ${String(index + 1).padStart(2, '0')}
+                            </span>
+                        </div>
+
+                        <div class="project-content">
+                            <h3>${title}</h3>
+
+                            <p class="project-description">
+                                ${description}
+                            </p>
+
+                            <div class="tech-list">
+                                ${technologyTags}
+                            </div>
+
+                            ${links.trim() ? `
+                                <div class="project-links">
+                                    ${links}
+                                </div>
+                            ` : ''}
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        // SCROLL REVEAL ANIMATIONS
+        function setupRevealAnimations() {
+            const elements = document.querySelectorAll('.reveal');
+
+            if (!('IntersectionObserver' in window)) {
+                elements.forEach(element => element.classList.add('visible'));
+                return;
+            }
+
+            const observer = new IntersectionObserver((entries, currentObserver) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        currentObserver.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.12
+            });
+
+            elements.forEach(element => observer.observe(element));
+        }
+
+        // INITIALIZE PAGE
+        document.addEventListener('DOMContentLoaded', () => {
+            setupNavigation();
+            updateFooterYear();
+            setupRevealAnimations();
+            loadProjects();
+        });
+    </script>
+
+</body>
+</html>

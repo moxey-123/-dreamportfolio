@@ -1,0 +1,2423 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore professional web development, software development, WordPress, data analytics and IT support services by ALII TECH.">
+
+    <title>Our Services | ALII TECH</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+>
+    <style>
+        :root {
+            --primary: #34d399;
+            --primary-dark: #059669;
+            --background: #061510;
+            --surface: #10251c;
+            --surface-light: #142d22;
+            --text: #d6e5df;
+            --muted: #9aafa6;
+            --border: rgba(167,243,208,.13);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            font-family: 'DM Sans', Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font: inherit;
+        }
+
+        .container {
+            width: min(90%, 1200px);
+            margin: auto;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        .section-label,
+        .eyebrow {
+            display: inline-block;
+            color: #6ee7b7;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 2.5px;
+            margin-bottom: 17px;
+        }
+
+        /* NAVIGATION */
+
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(6,21,16,.9);
+            border-bottom: 1px solid var(--border);
+            backdrop-filter: blur(18px);
+        }
+
+        .navbar {
+            height: 82px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #f2fff8;
+            font-size: 27px;
+            font-weight: 800;
+            letter-spacing: -1.3px;
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 27px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #c0d2ca;
+            font-size: 14px;
+            font-weight: 600;
+            position: relative;
+            transition: color .25s;
+        }
+
+        .nav-links a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width .25s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--primary);
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .nav-button {
+            color: #052016;
+            background: linear-gradient(135deg,#6ee7b7,#10b981);
+            padding: 12px 23px;
+            border-radius: 999px;
+            font-size: 14px;
+            font-weight: 800;
+            box-shadow: 0 8px 25px rgba(16,185,129,.18);
+            transition: .25s;
+        }
+
+        .nav-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(16,185,129,.28);
+        }
+
+        .menu-toggle {
+            display: none;
+            border: 0;
+            background: none;
+            color: #d1fae5;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* HERO */
+
+        .services-hero {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            padding: 115px 0 105px;
+
+            background:
+                radial-gradient(ellipse at 80% 35%,rgba(16,185,129,.18),transparent 35%),
+                radial-gradient(ellipse at 5% 90%,rgba(5,150,105,.12),transparent 35%),
+                linear-gradient(135deg,#071a12,#0b2118 55%,#071710);
+        }
+
+        .services-hero::before {
+            content: "";
+            position: absolute;
+            z-index: -1;
+            width: 500px;
+            height: 500px;
+            right: -180px;
+            top: -220px;
+            border: 1px solid rgba(110,231,183,.12);
+            border-radius: 50%;
+            box-shadow:
+                0 0 0 45px rgba(16,185,129,.025),
+                0 0 0 90px rgba(16,185,129,.018);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr .9fr;
+            align-items: center;
+            gap: 65px;
+        }
+
+        .hero-text {
+            animation: riseIn .8s ease both;
+        }
+
+        .hero-text h1 {
+            color: #f1fff7;
+            font-size: clamp(43px,5.3vw,67px);
+            line-height: 1.1;
+            letter-spacing: -2.8px;
+            margin-bottom: 23px;
+        }
+
+        .hero-text h1 span {
+            color: var(--primary);
+        }
+
+        .hero-text > p {
+            max-width: 570px;
+            color: #a9beb4;
+            font-size: 17px;
+            line-height: 1.9;
+            margin-bottom: 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 27px;
+            border-radius: 999px;
+            font-size: 14px;
+            font-weight: 800;
+            text-align: center;
+            transition: .3s;
+        }
+
+        .btn-primary {
+            color: #052016;
+            background: linear-gradient(135deg,#6ee7b7,#10b981);
+            box-shadow: 0 8px 25px rgba(16,185,129,.18);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(16,185,129,.28);
+        }
+
+        .btn-outline {
+            color: #a7f3d0;
+            border: 1px solid rgba(110,231,183,.5);
+            background: rgba(16,185,129,.06);
+        }
+
+        .btn-outline:hover {
+            background: rgba(16,185,129,.16);
+            transform: translateY(-3px);
+        }
+
+        /* HERO VISUAL */
+
+        .hero-visual {
+            display: flex;
+            justify-content: center;
+            perspective: 1000px;
+            animation: riseIn .9s .15s ease both;
+        }
+
+        .service-visual-card {
+            position: relative;
+            width: 100%;
+            max-width: 440px;
+            padding: 32px;
+            overflow: hidden;
+            border-radius: 22px;
+            border: 1px solid rgba(110,231,183,.2);
+            background: linear-gradient(145deg,#142d22,#0a1d14);
+            box-shadow: 0 30px 80px rgba(0,0,0,.4);
+            animation: floatCard 6s ease-in-out infinite;
+        }
+
+        .visual-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 35px;
+        }
+
+        .visual-top span {
+            color: #6ee7b7;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .live-dot {
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background: #34d399;
+            box-shadow: 0 0 15px #34d399;
+        }
+
+        .visual-title {
+            color: #edfff5;
+            font-size: 25px;
+            margin-bottom: 8px;
+        }
+
+        .visual-description {
+            color: #9fb5a9;
+            font-size: 13px;
+            margin-bottom: 30px;
+        }
+
+        .visual-service {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .visual-icon {
+            width: 44px;
+            height: 44px;
+            display: grid;
+            place-items: center;
+            border-radius: 12px;
+            color: #6ee7b7;
+            background: rgba(16,185,129,.13);
+            font-size: 21px;
+        }
+
+        .visual-service strong {
+            display: block;
+            color: #eafff2;
+            font-size: 14px;
+        }
+
+        .visual-service small {
+            color: #91aa9d;
+            font-size: 11px;
+        }
+
+        /* INTRO */
+
+        .intro-section {
+            background: #091a13;
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: .9fr 1.1fr;
+            gap: 70px;
+            align-items: center;
+        }
+
+        .intro-grid h2 {
+            color: #f0fff6;
+            font-size: clamp(32px,4vw,43px);
+            line-height: 1.3;
+            letter-spacing: -1.5px;
+        }
+
+        .intro-grid h2 span {
+            color: var(--primary);
+        }
+
+        .intro-grid p {
+            color: #a9beb4;
+            margin-bottom: 17px;
+            line-height: 1.9;
+        }
+
+        /* SECTION HEADING */
+
+        .section-heading {
+            max-width: 700px;
+            margin: 0 auto 55px;
+            text-align: center;
+        }
+
+        .section-heading h2 {
+            color: #f0fff6;
+            font-size: clamp(32px,4vw,44px);
+            letter-spacing: -1.5px;
+            margin-bottom: 13px;
+        }
+
+        .section-heading h2 span {
+            color: var(--primary);
+        }
+
+        .section-heading p {
+            color: #9fb5a9;
+            line-height: 1.9;
+        }
+
+        /* SERVICES */
+
+        .services-section {
+            background: #0b1d16;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3,minmax(0,1fr));
+            gap: 24px;
+        }
+
+        .service-card {
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            min-height: 280px;
+            padding: 30px;
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            background: linear-gradient(145deg,#142d22,#0e2118);
+            transition: .4s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-9px);
+            border-color: rgba(52,211,153,.5);
+            box-shadow: 0 22px 50px rgba(0,0,0,.25);
+        }
+
+        .service-card::after {
+            content: "";
+            position: absolute;
+            width: 130px;
+            height: 130px;
+            right: -80px;
+            bottom: -80px;
+            border-radius: 50%;
+            background: rgba(16,185,129,.12);
+            filter: blur(25px);
+            transition: .4s;
+        }
+
+        .service-card:hover::after {
+            transform: scale(2);
+        }
+
+        .service-icon {
+            width: 57px;
+            height: 57px;
+            display: grid;
+            place-items: center;
+            margin-bottom: 22px;
+            color: #6ee7b7;
+            background: rgba(16,185,129,.13);
+            border: 1px solid rgba(110,231,183,.17);
+            border-radius: 15px;
+            font-size: 27px;
+            transition: .4s;
+        }
+
+        .service-card:hover .service-icon {
+            color: #052016;
+            background: linear-gradient(135deg,#6ee7b7,#10b981);
+            transform: rotate(-7deg) scale(1.08);
+        }
+
+        .service-card h3 {
+            color: #eafff2;
+            font-size: 19px;
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            color: #9fb5a9;
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        .service-link {
+            display: inline-block;
+            width: fit-content;
+            color: #6ee7b7;
+            font-size: 13px;
+            font-weight: 800;
+            margin-top: auto;
+            padding-top: 22px;
+            transition: .3s;
+        }
+
+        .service-link:hover {
+            color: white;
+            transform: translateX(5px);
+        }
+
+        .loading-message,
+        .empty-message,
+        .error-message {
+            grid-column: 1/-1;
+            padding: 35px;
+            color: #a9beb4;
+            text-align: center;
+        }
+
+        /* SERVICE DETAIL */
+
+        .detail-section {
+            background: #071710;
+        }
+
+        .detail-grid {
+            display: grid;
+            grid-template-columns: repeat(2,minmax(0,1fr));
+            gap: 25px;
+        }
+
+        .detail-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 22px;
+            padding: 30px;
+            border: 1px solid var(--border);
+            border-radius: 17px;
+            background: linear-gradient(145deg,#12291f,#0b1e15);
+            transition: .35s;
+        }
+
+        .detail-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(52,211,153,.4);
+        }
+
+        .detail-number {
+            flex-shrink: 0;
+            color: #34d399;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .detail-card h3 {
+            color: #eafff2;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .detail-card p {
+            color: #9fb5a9;
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+        /* PROCESS */
+
+        .process-section {
+            background: #0b1d16;
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(4,minmax(0,1fr));
+            gap: 22px;
+        }
+
+        .process-card {
+            position: relative;
+            padding: 28px 23px;
+            background: linear-gradient(145deg,#142d22,#0e2118);
+            border: 1px solid var(--border);
+            border-radius: 17px;
+            transition: .35s;
+        }
+
+        .process-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(52,211,153,.5);
+        }
+
+        .process-number {
+            color: rgba(110,231,183,.5);
+            font-size: 35px;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .process-card h3 {
+            color: #eafff2;
+            font-size: 17px;
+            margin-bottom: 10px;
+        }
+
+        .process-card p {
+            color: #9fb5a9;
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        /* WHY CHOOSE US */
+
+        .why-section {
+            background: #071710;
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 65px;
+            align-items: center;
+        }
+
+        .why-content h2 {
+            color: #f0fff6;
+            font-size: clamp(32px,4vw,43px);
+            line-height: 1.3;
+            margin-bottom: 20px;
+        }
+
+        .why-content h2 span {
+            color: var(--primary);
+        }
+
+        .why-content > p {
+            color: #9fb5a9;
+            line-height: 1.9;
+            margin-bottom: 25px;
+        }
+
+        .why-list {
+            display: grid;
+            gap: 17px;
+        }
+
+        .why-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .check-icon {
+            flex-shrink: 0;
+            width: 27px;
+            height: 27px;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            color: #052016;
+            background: #34d399;
+            font-size: 14px;
+            font-weight: 800;
+        }
+
+        .why-item h3 {
+            color: #eafff2;
+            font-size: 15px;
+            margin-bottom: 3px;
+        }
+
+        .why-item p {
+            color: #91aa9d;
+            font-size: 12px;
+        }
+
+        .why-visual {
+            padding: 35px;
+            border: 1px solid var(--border);
+            border-radius: 22px;
+            background:
+                radial-gradient(circle at 90% 10%,rgba(16,185,129,.16),transparent 40%),
+                linear-gradient(145deg,#142d22,#091a12);
+        }
+
+        .why-visual h3 {
+            color: #edfff5;
+            font-size: 25px;
+            margin-bottom: 12px;
+        }
+
+        .why-visual > p {
+            color: #9fb5a9;
+            font-size: 14px;
+            line-height: 1.9;
+            margin-bottom: 28px;
+        }
+
+        .why-highlight {
+            padding: 17px 0;
+            border-top: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+        }
+
+        .why-highlight strong {
+            color: #6ee7b7;
+            font-size: 14px;
+        }
+
+        .why-highlight span {
+            color: #b5cabe;
+            font-size: 13px;
+        }
+
+        /* INDUSTRIES */
+
+        .industries-section {
+            background: #091a13;
+        }
+
+        .industries-grid {
+            display: grid;
+            grid-template-columns: repeat(4,minmax(0,1fr));
+            gap: 20px;
+        }
+
+        .industry-card {
+            padding: 27px 20px;
+            text-align: center;
+            background: linear-gradient(145deg,#142d22,#0d2118);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            transition: .35s;
+        }
+
+        .industry-card:hover {
+            transform: translateY(-7px);
+            border-color: rgba(52,211,153,.45);
+        }
+
+        .industry-card span {
+            display: block;
+            color: #6ee7b7;
+            font-size: 30px;
+            margin-bottom: 13px;
+        }
+
+        .industry-card h3 {
+            color: #eafff2;
+            font-size: 15px;
+        }
+
+        /* FAQ */
+
+        .faq-section {
+            background: #071710;
+        }
+
+        .faq-container {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .faq-item {
+            margin-bottom: 14px;
+            overflow: hidden;
+            background: #10251c;
+            border: 1px solid var(--border);
+            border-radius: 13px;
+        }
+
+        .faq-question {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            padding: 21px 23px;
+            border: none;
+            background: transparent;
+            color: #eafff2;
+            text-align: left;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .faq-question span:last-child {
+            color: #6ee7b7;
+            font-size: 22px;
+            transition: transform .3s;
+        }
+
+        .faq-item.open .faq-question span:last-child {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            display: none;
+            padding: 0 23px 22px;
+            color: #9fb5a9;
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        .faq-item.open .faq-answer {
+            display: block;
+            animation: riseIn .3s ease;
+        }
+
+        /* CTA */
+
+        .cta-section {
+            position: relative;
+            overflow: hidden;
+            padding: 85px 0;
+            background: linear-gradient(115deg,#065f46,#047857 55%,#064e3b);
+        }
+
+        .cta-section::after {
+            content: "";
+            position: absolute;
+            width: 350px;
+            height: 350px;
+            right: -110px;
+            top: -190px;
+            border: 1px solid rgba(209,250,229,.15);
+            border-radius: 50%;
+            box-shadow:
+                0 0 0 45px rgba(209,250,229,.035),
+                0 0 0 90px rgba(209,250,229,.025);
+        }
+
+        .cta-content {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 35px;
+        }
+
+        .cta-content h2 {
+            color: #f0fff6;
+            font-size: clamp(28px,4vw,37px);
+            line-height: 1.3;
+            margin-bottom: 12px;
+        }
+
+        .cta-content p {
+            color: #c4f3dd;
+        }
+
+        .btn-light {
+            color: #065f46;
+            background: white;
+            white-space: nowrap;
+        }
+
+        .btn-light:hover {
+            background: #d1fae5;
+            transform: translateY(-3px);
+        }
+
+
+
+
+
+
+
+        
+        /* FOOTER */
+
+/* =========================================
+   RESPONSIVE ALII TECH FOOTER
+========================================= */
+
+.site-footer {
+    position: relative;
+    background: #071a12;
+    color: #d1ddd6;
+    padding: 75px 5% 25px;
+    overflow: hidden;
+    border-top: 1px solid rgba(16,185,129,.15);
+}
+
+.site-footer::before {
+    content: "";
+    position: absolute;
+    top: -180px;
+    left: 15%;
+    width: 350px;
+    height: 350px;
+    background: rgba(16,185,129,.07);
+    border-radius: 50%;
+    filter: blur(90px);
+    pointer-events: none;
+}
+
+.footer-container {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+.footer-top {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.2fr 1.3fr;
+    gap: 35px;
+    padding-bottom: 50px;
+}
+
+.footer-brand,
+.footer-column {
+    min-width: 0;
+}
+
+.footer-logo {
+    display: inline-block;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: #fff;
+    margin-bottom: 18px;
+}
+
+.footer-logo span {
+    color: #10b981;
+}
+
+.footer-description {
+    max-width: 320px;
+    color: #91a69a;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.footer-socials {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.footer-socials a {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #b9c9bf;
+    background: rgba(255,255,255,.04);
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 12px;
+    font-size: 16px;
+    transition: all .3s ease;
+}
+
+.footer-socials a:hover {
+    color: #fff;
+    background: #10b981;
+    border-color: #10b981;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(16,185,129,.2);
+}
+
+.footer-column h3 {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.footer-column h3::after {
+    content: "";
+    display: block;
+    width: 28px;
+    height: 2px;
+    background: #10b981;
+    margin-top: 12px;
+    border-radius: 5px;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 14px;
+}
+
+.footer-column ul li a {
+    color: #91a69a;
+    font-size: 14px;
+    transition: color .3s ease, padding-left .3s ease;
+}
+
+.footer-column ul li a:hover {
+    color: #10b981;
+    padding-left: 5px;
+}
+
+.footer-contact p {
+    color: #91a69a;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.footer-contact-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #10b981;
+    font-size: 14px;
+    font-weight: 700;
+    transition: gap .3s ease;
+}
+
+.footer-contact-link:hover {
+    gap: 16px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(255,255,255,.08);
+}
+
+.footer-bottom p {
+    color: #71877a;
+    font-size: 13px;
+    margin: 0;
+    line-height: 1.7;
+}
+
+.footer-bottom-tagline {
+    text-align: right;
+}
+
+/* TABLETS */
+
+@media (max-width: 1000px) {
+    .footer-top {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 45px;
+        row-gap: 45px;
+    }
+
+    .footer-description {
+        max-width: 350px;
+    }
+}
+
+/* MOBILE PHONES */
+
+@media (max-width: 600px) {
+    .site-footer {
+        padding: 60px 6% 22px;
+    }
+
+    .footer-top {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 38px 20px;
+        padding-bottom: 35px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-logo {
+        font-size: 26px;
+    }
+
+    .footer-description {
+        max-width: 100%;
+        font-size: 13px;
+    }
+
+    .footer-column h3 {
+        font-size: 15px;
+        margin-bottom: 19px;
+    }
+
+    .footer-column ul li {
+        margin-bottom: 12px;
+    }
+
+    .footer-column ul li a {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .footer-contact p {
+        font-size: 13px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding-top: 20px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+        text-align: left;
+    }
+
+    .footer-bottom-tagline {
+        text-align: left;
+    }
+}
+
+/* EXTRA SMALL PHONES */
+
+@media (max-width: 360px) {
+    .site-footer {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .footer-top {
+        column-gap: 12px;
+    }
+
+    .footer-column h3 {
+        font-size: 14px;
+    }
+
+    .footer-column ul li a {
+        font-size: 12px;
+    }
+
+    .footer-description {
+        font-size: 12px;
+    }
+}
+
+
+
+
+
+
+
+
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            padding-top: 25px;
+            border-top: 1px solid rgba(255,255,255,.08);
+        }
+
+        .footer-bottom p {
+            color: #71877a;
+            font-size: 13px;
+            margin: 0;
+            line-height: 1.7;
+        }
+
+        .footer-bottom-tagline {
+            text-align: right;
+        }
+
+        /* SCROLL REVEAL */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity .7s ease, transform .7s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ANIMATIONS */
+
+        @keyframes riseIn {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes breathe {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.06);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+
+
+        
+        /* RESPONSIVE */
+
+        @media(max-width:1000px) {
+            .services-grid {
+                grid-template-columns: repeat(2,minmax(0,1fr));
+            }
+
+            .process-grid,
+            .industries-grid {
+                grid-template-columns: repeat(2,minmax(0,1fr));
+            }
+
+            .nav-links {
+                gap: 13px;
+            }
+        }
+
+        @media(max-width:768px) {
+            .navbar {
+                height: 72px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-button {
+                display: none;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 72px;
+                left: 0;
+                width: 100%;
+                padding: 25px 5%;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 18px;
+                background: #0b1d16;
+                border-bottom: 1px solid var(--border);
+            }
+
+            .nav-links.show {
+                display: flex;
+            }
+
+            .nav-links li {
+                width: 100%;
+            }
+
+            .nav-links a {
+                color: #d6e5df;
+            }
+
+            .nav-links a::after {
+                display: none;
+            }
+
+            .hero-grid,
+            .intro-grid,
+            .why-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .services-hero {
+                padding: 80px 0;
+            }
+
+            .section-padding {
+                padding: 75px 0;
+            }
+
+            .detail-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-content,
+            .footer-content {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+        @media(max-width:600px) {
+            .services-grid,
+            .process-grid,
+            .industries-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-text h1 {
+                font-size: clamp(38px,10vw,49px);
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .hero-buttons .btn {
+                width: 100%;
+            }
+
+            .service-visual-card {
+                padding: 24px;
+            }
+
+            .service-card,
+            .detail-card {
+                padding: 24px;
+            }
+
+            .footer-links {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .why-visual {
+                padding: 25px;
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                ALII<span>TECH</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <a href="contact.html" class="nav-button">Let's Talk</a>
+
+            <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="services-hero">
+
+            <div class="container hero-grid">
+
+                <div class="hero-text">
+
+                    <span class="eyebrow">
+                        WHAT WE DO · ALII TECH
+                    </span>
+
+                    <h1>
+                        Digital Services.
+                        <span>Real Solutions.</span>
+                    </h1>
+
+                    <p>
+                        We transform ideas into powerful digital experiences.
+                        From professional websites and custom software to
+                        data analytics and reliable IT support, we provide
+                        technology that helps businesses move forward.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#our-services" class="btn btn-primary">
+                            Explore Our Services →
+                        </a>
+
+                        <a href="contact.html" class="btn btn-outline">
+                            Discuss Your Project
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="hero-visual">
+
+                    <div class="service-visual-card">
+
+                        <div class="visual-top">
+                            <span>ALII TECH / SERVICES</span>
+                            <div class="live-dot"></div>
+                        </div>
+
+                        <h2 class="visual-title">
+                            Technology That Works.
+                        </h2>
+
+                        <p class="visual-description">
+                            Practical digital solutions for modern businesses.
+                        </p>
+
+                        <div class="visual-service">
+                            <div class="visual-icon">⌘</div>
+                            <div>
+                                <strong>Web Development</strong>
+                                <small>Modern digital experiences</small>
+                            </div>
+                        </div>
+
+                        <div class="visual-service">
+                            <div class="visual-icon">⚙</div>
+                            <div>
+                                <strong>Software Solutions</strong>
+                                <small>Smart business applications</small>
+                            </div>
+                        </div>
+
+                        <div class="visual-service">
+                            <div class="visual-icon">▥</div>
+                            <div>
+                                <strong>Data Analytics</strong>
+                                <small>Insights that drive decisions</small>
+                            </div>
+                        </div>
+
+                        <div class="visual-service">
+                            <div class="visual-icon">✧</div>
+                            <div>
+                                <strong>IT Support</strong>
+                                <small>Reliable technical assistance</small>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- INTRODUCTION -->
+
+        <section class="intro-section section-padding">
+
+            <div class="container intro-grid">
+
+                <div class="reveal">
+
+                    <span class="section-label">
+                        OUR EXPERTISE
+                    </span>
+
+                    <h2>
+                        More Than Technology.
+                        <span>Solutions With Purpose.</span>
+                    </h2>
+
+                </div>
+
+                <div class="reveal">
+
+                    <p>
+                        At ALII TECH, we believe technology should solve
+                        problems, simplify processes and create opportunities.
+                    </p>
+
+                    <p>
+                        Our services combine creativity, technical expertise
+                        and practical thinking to deliver digital solutions
+                        that respond to real business needs.
+                    </p>
+
+                    <p>
+                        Whether you are starting a business, improving
+                        existing systems or developing a new digital product,
+                        we are ready to help you move forward.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SERVICES FROM BACKEND -->
+
+        <section class="services-section section-padding" id="our-services">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-label">
+                        WHAT WE OFFER
+                    </span>
+
+                    <h2>
+                        Our Professional <span>Services</span>
+                    </h2>
+
+                    <p>
+                        Explore our digital services, designed to support
+                        your ideas, business operations and long-term growth.
+                    </p>
+
+                </div>
+
+                <div class="services-grid" id="servicesContainer">
+
+                    <p class="loading-message">
+                        Loading our services...
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- WHAT WE CAN BUILD -->
+
+        <section class="detail-section section-padding">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-label">
+                        OUR CAPABILITIES
+                    </span>
+
+                    <h2>
+                        What We Can <span>Build For You</span>
+                    </h2>
+
+                    <p>
+                        Practical technology solutions tailored to different
+                        business needs and digital ambitions.
+                    </p>
+
+                </div>
+
+                <div class="detail-grid">
+
+                    <article class="detail-card reveal">
+                        <span class="detail-number">01</span>
+                        <div>
+                            <h3>Business Websites</h3>
+                            <p>
+                                Professional, responsive websites that
+                                establish your brand, showcase your services
+                                and help customers connect with your business.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="detail-card reveal">
+                        <span class="detail-number">02</span>
+                        <div>
+                            <h3>Custom Web Applications</h3>
+                            <p>
+                                Interactive applications, dashboards,
+                                management platforms and business systems
+                                built around your requirements.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="detail-card reveal">
+                        <span class="detail-number">03</span>
+                        <div>
+                            <h3>WordPress Development</h3>
+                            <p>
+                                WordPress websites, business websites,
+                                content management solutions and website
+                                customization.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="detail-card reveal">
+                        <span class="detail-number">04</span>
+                        <div>
+                            <h3>Data Analytics & Reporting</h3>
+                            <p>
+                                Data cleaning, organization, analysis,
+                                visualization and meaningful reporting
+                                to support informed decisions.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="detail-card reveal">
+                        <span class="detail-number">05</span>
+                        <div>
+                            <h3>IT Support & Troubleshooting</h3>
+                            <p>
+                                Technical assistance, computer maintenance,
+                                software installation, troubleshooting
+                                and general IT support.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="detail-card reveal">
+                        <span class="detail-number">06</span>
+                        <div>
+                            <h3>Database Solutions</h3>
+                            <p>
+                                Database design, organization, integration
+                                and management for applications and
+                                business information systems.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- DEVELOPMENT PROCESS -->
+
+        <section class="process-section section-padding">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-label">
+                        HOW WE WORK
+                    </span>
+
+                    <h2>
+                        From Idea to <span>Reality</span>
+                    </h2>
+
+                    <p>
+                        A clear and collaborative process that takes
+                        your project from its initial idea to delivery.
+                    </p>
+
+                </div>
+
+                <div class="process-grid">
+
+                    <article class="process-card reveal">
+                        <div class="process-number">01</div>
+                        <h3>Discovery</h3>
+                        <p>
+                            We understand your goals, challenges,
+                            requirements and project vision.
+                        </p>
+                    </article>
+
+                    <article class="process-card reveal">
+                        <div class="process-number">02</div>
+                        <h3>Planning & Design</h3>
+                        <p>
+                            We develop a clear project direction,
+                            structure and user-focused design.
+                        </p>
+                    </article>
+
+                    <article class="process-card reveal">
+                        <div class="process-number">03</div>
+                        <h3>Development</h3>
+                        <p>
+                            We turn the approved design and requirements
+                            into a functional digital solution.
+                        </p>
+                    </article>
+
+                    <article class="process-card reveal">
+                        <div class="process-number">04</div>
+                        <h3>Testing & Delivery</h3>
+                        <p>
+                            We test the solution, refine its functionality
+                            and prepare it for delivery.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- WHY CHOOSE US -->
+
+        <section class="why-section section-padding">
+
+            <div class="container why-grid">
+
+                <div class="why-content reveal">
+
+                    <span class="section-label">
+                        THE ALII TECH DIFFERENCE
+                    </span>
+
+                    <h2>
+                        Why Work With <span>ALII TECH?</span>
+                    </h2>
+
+                    <p>
+                        We focus on understanding your needs and creating
+                        solutions that provide genuine value.
+                        Every project deserves attention, quality
+                        and a thoughtful approach.
+                    </p>
+
+                    <div class="why-list">
+
+                        <div class="why-item">
+                            <span class="check-icon">✓</span>
+                            <div>
+                                <h3>Solutions Built Around Your Needs</h3>
+                                <p>We consider your specific goals and requirements.</p>
+                            </div>
+                        </div>
+
+                        <div class="why-item">
+                            <span class="check-icon">✓</span>
+                            <div>
+                                <h3>Modern Technologies</h3>
+                                <p>We use appropriate modern tools and technologies.</p>
+                            </div>
+                        </div>
+
+                        <div class="why-item">
+                            <span class="check-icon">✓</span>
+                            <div>
+                                <h3>Professional Approach</h3>
+                                <p>We value communication, organization and quality.</p>
+                            </div>
+                        </div>
+
+                        <div class="why-item">
+                            <span class="check-icon">✓</span>
+                            <div>
+                                <h3>Practical Digital Solutions</h3>
+                                <p>Our focus is solving real problems through technology.</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="why-visual reveal">
+
+                    <span class="section-label">
+                        OUR COMMITMENT
+                    </span>
+
+                    <h3>Building Better Digital Experiences.</h3>
+
+                    <p>
+                        We approach every project with the goal of
+                        creating something useful, reliable and
+                        meaningful for the people who use it.
+                    </p>
+
+                    <div class="why-highlight">
+                        <span>Our focus</span>
+                        <strong>Quality</strong>
+                    </div>
+
+                    <div class="why-highlight">
+                        <span>Our approach</span>
+                        <strong>Innovation</strong>
+                    </div>
+
+                    <div class="why-highlight">
+                        <span>Our priority</span>
+                        <strong>Your Goals</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- INDUSTRIES -->
+
+        <section class="industries-section section-padding">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-label">
+                        WHO WE SERVE
+                    </span>
+
+                    <h2>
+                        Industries We <span>Support</span>
+                    </h2>
+
+                    <p>
+                        We work with different organizations and individuals
+                        to help them use technology effectively.
+                    </p>
+
+                </div>
+
+                <div class="industries-grid">
+
+                    <article class="industry-card reveal">
+                        <span>⌂</span>
+                        <h3>Small Businesses</h3>
+                    </article>
+
+                    <article class="industry-card reveal">
+                        <span>▤</span>
+                        <h3>Education</h3>
+                    </article>
+
+                    <article class="industry-card reveal">
+                        <span>✚</span>
+                        <h3>Healthcare</h3>
+                    </article>
+
+                    <article class="industry-card reveal">
+                        <span>✧</span>
+                        <h3>Startups</h3>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FAQ -->
+
+        <section class="faq-section section-padding">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-label">
+                        GOT QUESTIONS?
+                    </span>
+
+                    <h2>
+                        Frequently Asked <span>Questions</span>
+                    </h2>
+
+                    <p>
+                        Here are answers to some common questions
+                        about working with ALII TECH.
+                    </p>
+
+                </div>
+
+                <div class="faq-container">
+
+                    <div class="faq-item reveal">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>What services does ALII TECH provide?</span>
+                            <span>+</span>
+                        </button>
+                        <div class="faq-answer">
+                            ALII TECH provides web development,
+                            custom software solutions, WordPress development,
+                            data analytics, database solutions and IT support.
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Can you build a website for my business?</span>
+                            <span>+</span>
+                        </button>
+                        <div class="faq-answer">
+                            Yes. We can develop professional and responsive
+                            websites designed around your business,
+                            services and target audience.
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Can you develop custom management systems?</span>
+                            <span>+</span>
+                        </button>
+                        <div class="faq-answer">
+                            Yes. We can discuss your requirements and
+                            develop custom web-based management systems
+                            and applications for your organization.
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>How do I request a service?</span>
+                            <span>+</span>
+                        </button>
+                        <div class="faq-answer">
+                            Simply visit our contact page and share your
+                            project requirements. We can then discuss
+                            your needs and the next steps.
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Do you work with small businesses and startups?</span>
+                            <span>+</span>
+                        </button>
+                        <div class="faq-answer">
+                            Absolutely. We welcome projects from small
+                            businesses, startups, educational institutions
+                            and other organizations.
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CTA -->
+
+        <section class="cta-section">
+
+            <div class="container cta-content">
+
+                <div>
+
+                    <span class="section-label">
+                        LET'S BUILD SOMETHING GREAT
+                    </span>
+
+                    <h2>
+                        Have a Project in Mind?
+                        Let's Make It Happen.
+                    </h2>
+
+                    <p>
+                        Tell us about your idea and let's explore
+                        how technology can bring it to life.
+                    </p>
+
+                </div>
+
+                <a href="contact.html" class="btn btn-light">
+                    Start Your Project →
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+
+
+
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-container">
+
+            <div class="footer-top">
+
+                <!-- BRAND -->
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        ALII<span>TECH</span>
+                    </a>
+
+                    <p class="footer-description">
+                        Building elegant digital experiences, modern websites
+                        and smart technology solutions that help businesses grow.
+                    </p>
+
+                    <div class="footer-socials">
+                        <a href="https://github.com/moxey-123"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+
+                        <a href="https://www.linkedin.com/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="https://www.facebook.com/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- QUICK LINKS -->
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- SERVICES -->
+                <div class="footer-column">
+                    <h3>What I Do</h3>
+
+                    <ul>
+                        <li><a href="services.html">Web Development</a></li>
+                        <li><a href="services.html">WordPress Development</a></li>
+                        <li><a href="services.html">Data Analytics</a></li>
+                        <li><a href="services.html">IT Support</a></li>
+                        <li><a href="services.html">Software Solutions</a></li>
+                    </ul>
+                </div>
+
+                <!-- CONTACT -->
+                <div class="footer-column footer-contact">
+                    <h3>Let's Connect</h3>
+
+                    <p>
+                        Have a project or an idea?
+                        Let's create something meaningful together.
+                    </p>
+
+                    <a href="contact.html" class="footer-contact-link">
+                        Get In Touch
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- FOOTER BOTTOM -->
+            <div class="footer-bottom">
+                <p>
+                    &copy; <span id="currentYear"></span> ALII TECH.
+                    All rights reserved.
+                </p>
+
+                <p class="footer-bottom-tagline">
+                    Designed with care. Built with purpose.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+
+        const API_BASE_URL = 'http://localhost:5000/api';
+
+        document.addEventListener('DOMContentLoaded', () => {
+
+            setupNavigation();
+            updateFooterYear();
+            loadServices();
+            setupFAQ();
+            setupScrollAnimations();
+
+        });
+
+        // MOBILE NAVIGATION
+
+        function setupNavigation() {
+
+            const menuToggle = document.getElementById('menuToggle');
+            const navLinks = document.querySelector('.nav-links');
+
+            if (!menuToggle || !navLinks) return;
+
+            menuToggle.addEventListener('click', () => {
+
+                const isOpen = navLinks.classList.toggle('show');
+
+                menuToggle.setAttribute(
+                    'aria-expanded',
+                    String(isOpen)
+                );
+
+            });
+
+            navLinks.querySelectorAll('a').forEach(link => {
+
+                link.addEventListener('click', () => {
+
+                    navLinks.classList.remove('show');
+
+                    menuToggle.setAttribute(
+                        'aria-expanded',
+                        'false'
+                    );
+
+                });
+
+            });
+
+        }
+
+        // FOOTER YEAR
+
+        function updateFooterYear() {
+
+            const year = document.getElementById('currentYear');
+
+            if (year) {
+                year.textContent = new Date().getFullYear();
+            }
+
+        }
+
+        // SECURITY: ESCAPE HTML
+
+        function escapeHTML(value) {
+
+            return String(value ?? '').replace(/[&<>"']/g, character => {
+
+                const entities = {
+                    '&': '&amp;',
+                    '<': '&lt;',
+                    '>': '&gt;',
+                    '"': '&quot;',
+                    "'": '&#39;'
+                };
+
+                return entities[character];
+
+            });
+
+        }
+
+        // LOAD SERVICES FROM MONGODB
+
+        async function loadServices() {
+
+            const container = document.getElementById('servicesContainer');
+
+            if (!container) return;
+
+            try {
+
+                const response = await fetch(
+                    `${API_BASE_URL}/services`
+                );
+
+                const data = await response.json();
+
+                if (!response.ok || !data.success) {
+                    throw new Error(
+                        data.message || 'Unable to load services'
+                    );
+                }
+
+                const services = data.services || [];
+
+                if (services.length === 0) {
+
+                    container.innerHTML = `
+                        <p class="empty-message">
+                            Our services are being updated.
+                            Please check back soon.
+                        </p>
+                    `;
+
+                    return;
+
+                }
+
+                container.innerHTML = services.map(service => `
+
+                    <article class="service-card reveal">
+
+                        <div class="service-icon">
+                            ${escapeHTML(service.icon || '✦')}
+                        </div>
+
+                        <h3>
+                            ${escapeHTML(service.title || 'Our Service')}
+                        </h3>
+
+                        <p>
+                            ${escapeHTML(service.description || '')}
+                        </p>
+
+                        <a
+                            href="contact.html?service=${encodeURIComponent(service.title || '')}"
+                            class="service-link"
+                        >
+                            Discuss This Service →
+                        </a>
+
+                    </article>
+
+                `).join('');
+
+                // Reveal newly loaded service cards
+                observeNewElements(container);
+
+            } catch (error) {
+
+                console.error('Services loading error:', error);
+
+                container.innerHTML = `
+                    <p class="error-message">
+                        We couldn't load our services.
+                        Please try again later.
+                    </p>
+                `;
+
+            }
+
+        }
+
+        // FAQ ACCORDION
+
+        function setupFAQ() {
+
+            const questions = document.querySelectorAll('.faq-question');
+
+            questions.forEach(question => {
+
+                question.addEventListener('click', () => {
+
+                    const item = question.closest('.faq-item');
+
+                    const isOpen = item.classList.contains('open');
+
+                    // Close other questions
+                    document.querySelectorAll('.faq-item').forEach(faq => {
+
+                        faq.classList.remove('open');
+
+                        faq.querySelector('.faq-question')
+                            .setAttribute('aria-expanded', 'false');
+
+                    });
+
+                    if (!isOpen) {
+
+                        item.classList.add('open');
+
+                        question.setAttribute(
+                            'aria-expanded',
+                            'true'
+                        );
+
+                    }
+
+                });
+
+            });
+
+        }
+
+        // SCROLL REVEAL ANIMATIONS
+
+        let revealObserver;
+
+        function setupScrollAnimations() {
+
+            if (
+                window.matchMedia(
+                    '(prefers-reduced-motion: reduce)'
+                ).matches
+            ) {
+
+                document.querySelectorAll('.reveal').forEach(element => {
+                    element.classList.add('visible');
+                });
+
+                return;
+
+            }
+
+            revealObserver = new IntersectionObserver((entries, observer) => {
+
+                entries.forEach(entry => {
+
+                    if (entry.isIntersecting) {
+
+                        entry.target.classList.add('visible');
+
+                        observer.unobserve(entry.target);
+
+                    }
+
+                });
+
+            }, {
+                threshold: 0.12
+            });
+
+            observeNewElements(document);
+
+        }
+
+        function observeNewElements(container) {
+
+            const elements = container.querySelectorAll('.reveal');
+
+            if (
+                window.matchMedia(
+                    '(prefers-reduced-motion: reduce)'
+                ).matches
+            ) {
+
+                elements.forEach(element => {
+                    element.classList.add('visible');
+                });
+
+                return;
+
+            }
+
+            if (!revealObserver) return;
+
+            elements.forEach(element => {
+
+                if (!element.classList.contains('visible')) {
+                    revealObserver.observe(element);
+                }
+
+            });
+
+        }
+
+    </script>
+
+</body>
+</html>
